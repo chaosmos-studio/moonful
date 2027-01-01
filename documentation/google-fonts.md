@@ -7,8 +7,12 @@ Moonful Display, Moonful Text and Moonful Marble each have one style, Regular, a
 Checked on 1 January 2027.
 
 - No font named Moonful was found on Google Fonts, DaFont or by web search. Paid font shops were searched only through web search.
-- In the United States, MOONFUL is a registered trademark for clothing (registration 5560446, class 25). Two later applications, for supplements and for skincare, were abandoned.
-- The European, WIPO and Indian registers could not be searched automatically and need a search by hand.
+- No live Moonful trademark was found for fonts, software, games or design.
+- The WIPO Global Brand Database shows two live marks. Germany 302026213704, registered on 15 July 2026, covers fragrance, jewellery, clothing and shops selling them (classes 3, 14, 25 and 35). United States 5560446 covers clothing (class 25).
+- Two United States applications, 88699823 for supplements and 98902005 for skincare, have ended.
+- EUIPO eSearch shows no trademarks and no designs.
+- The official Indian register needs a login and was not searched. WIPO's copy of it, up to 27 March 2026, has no Moonful.
+- WIPO lists 829 similar spellings. Only about 20 of the closest were read.
 
 ## Design
 
