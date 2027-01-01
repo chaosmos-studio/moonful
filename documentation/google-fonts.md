@@ -23,5 +23,5 @@ Paid fonts could not be compared this way.
 
 ## Checks
 
-Font Bakery, with its Google Fonts profile and the network checks left out, reports no failures for any of the three fonts.
+Font Bakery and Fontspector, with their Google Fonts profiles and the network checks left out, report no failures for any of the three fonts.
 The Vietnamese has not been read by a native reader.

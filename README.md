@@ -11,6 +11,9 @@ Moonful is the typeface of [Chaosmos](https://chaosmos.studio), a small studio t
 Each font has 601 characters: Western, Central and Eastern European languages and Vietnamese in the Latin alphabet, 26 currency signs, maths, fractions, arrows and game signs.
 It does not cover Devanagari.
 
+Download [TTF and WOFF2 files](https://github.com/chaosmos-studio/moonful/releases/latest).
+Each font comes in one weight, and its letters are already spaced, so leave letter spacing at 0.
+
 ## The idea
 
 - Every curve is a crescent moon: a round shape with its round shadow slid to one side.
@@ -28,6 +31,8 @@ It does not cover Devanagari.
 ![Moonful Display alphabet and selected signs](specimens/glyphs-display.png)
 
 ![Moonful Text alphabet and selected signs](specimens/glyphs-text.png)
+
+![Moonful Marble alphabet and selected signs](specimens/glyphs-marble.png)
 
 ## OpenType features
 
