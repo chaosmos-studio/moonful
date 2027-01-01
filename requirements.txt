@@ -1,0 +1,8 @@
+fonttools==4.69.1
+ufo2ft==3.11.0
+ufoLib2==0.19.1
+shapely==2.2.0
+numpy==2.5.3
+Brotli==1.2.1
+uharfbuzz==0.57.0
+Pillow==13.0.0

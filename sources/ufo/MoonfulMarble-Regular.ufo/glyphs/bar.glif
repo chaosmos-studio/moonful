@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar" format="2">
+  <advance width="167"/>
+  <unicode hex="007C"/>
+  <outline>
+    <contour>
+      <point x="125" y="-155" type="curve"/>
+      <point x="125" y="785" type="line"/>
+      <point x="123" y="790"/>
+      <point x="124" y="788"/>
+      <point x="119" y="790" type="curve"/>
+      <point x="79" y="790" type="line"/>
+      <point x="39" y="790" type="line"/>
+      <point x="34" y="788"/>
+      <point x="36" y="790"/>
+      <point x="34" y="785" type="curve"/>
+      <point x="34" y="-155" type="line"/>
+      <point x="36" y="-160"/>
+      <point x="35" y="-158"/>
+      <point x="40" y="-160" type="curve"/>
+      <point x="80" y="-160" type="line"/>
+      <point x="120" y="-160" type="line"/>
+      <point x="124" y="-158"/>
+      <point x="123" y="-160"/>
+    </contour>
+  </outline>
+</glyph>
